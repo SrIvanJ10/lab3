@@ -24,11 +24,11 @@ class SignupEndpointTests(APITestCase):
 
     def test_signup_create_successfully_with_required_names(self):
         payload = {
-            "username": "newuser",
-            "password": "strongpass123",
-            "first_name": "New",
-            "last_name": "User",
-            "email": "newuser@example.com",
+            "username": "dios",
+            "password": "PadreNuestro123",
+            "first_name": "Dios",
+            "last_name": "Todopoderoso",
+            "email": "dios@mio.com",
         }
 
         response = self.client.post(reverse("user-signup"), payload, format="json")
